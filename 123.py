@@ -20,3 +20,6 @@ for epoch in range(10):
     optimizer.step()
 
     print(loss.item())
+
+
+print('git test')
